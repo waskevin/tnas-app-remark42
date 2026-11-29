@@ -11,8 +11,10 @@
 ## 运行示例
 
 ```bash
-docker run -d --name remark42 --restart unless-stopped -e TZ=Asia/Shanghai umputun/remark42:v1.11.3
+docker compose up -d
 ```
+
+The compose file follows the [official Remark42 parameters](https://remark42.com/docs/configuration/parameters/): host port 10045 maps to the web server's 8080 port, `REMARK_URL` and `SECRET` are configurable environment variables, anonymous login is enabled for the precheck, and `./var` persists the Bolt database and avatars under `/srv/var`. Set a unique `REMARK_SECRET` before production use.
 
 请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
 
