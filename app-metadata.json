@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Remark42 is a self-hosted comment server with anonymous authentication and persistent Bolt storage under /srv/var.",
-  "submission_status": "submitted_pending_review"
+  "description": "Remark42 is a self-hosted comment server with anonymous authentication and persistent Bolt storage under /srv/var."
 }
