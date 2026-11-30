@@ -7,8 +7,8 @@
     "arm64"
   ],
   "evidence": "http_screenshot",
-  "screenshot_path": "precheck-screenshots/remark42/x86_64/run.png",
+  "screenshot_path": "precheck-screenshots/remark42/x86_64/recheck-official.png",
   "precheck_status": "http_ok",
-  "runtime_note": "x86_64 runtime probe used persistent /srv/var volume and returned HTTP 200 on /web/ (HTTP 404 on root); Remark42 demo page screenshot captured",
+  "runtime_note": "Official Remark42 configuration started on NAS 10.18.8.154 with required URL/secret/anonymous-auth variables and /srv/var persistence; real browser page title Demo | Remark42 loaded at /web/. Temporary stack and data were cleaned.",
   "submission_status": "not_submitted"
 }
